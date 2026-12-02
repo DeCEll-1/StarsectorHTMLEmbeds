@@ -1,1 +1,0 @@
-deno run -A puppeteer.js
