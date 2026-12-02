@@ -650,6 +650,446 @@
     "id": "ass_supermodular_superS"
   },
   {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_arethusa"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_astera"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_astrolabe"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_barkentine"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_barque"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_bawley"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_bolster"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_bombardier"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_bourbon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_brigantine"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_carrack"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_chester"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_clipper"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_pdplat"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_collier"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_coventry"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_cutty"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_danube"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_dhow"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_draeck"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_drebbel"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_dromon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_exeter"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_foudre"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_freebooter"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_fusta"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_galleon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_griffon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_ironclad"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_jacht"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_jackdaw"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_kerberos"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_knarr"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_krage"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_lennox"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_naruebet"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_odam"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_pinnacle"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_raven"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_retourschip"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_schooner"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_scow"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_shallop"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_sloop"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_syracusia"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_triton"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_vasa"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_vergulde"
+  },
+  {
+    "modID": "CFT",
+    "type": "Ship",
+    "id": "CFT_vestale"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_basilisk"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_bombard"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_l_carronade"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_m_carronade"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_s_carronade"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_chet"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_culverin"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_dartgun"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_demiculverin"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_lrgautocannon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_medautocannon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_ltautocannon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_falconet"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_firestorm"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_fogger"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_autocannon"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_hellfirerockets"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_howellpod"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_howitzer"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_infernorockets"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_katyusha"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_lpmb"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_mpmb"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_paixhan"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_pointmissiles"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_pmb"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_saker"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_shredder"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_sledge"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_spreadchaingun"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_twinrocket"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_volleyrocket"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_mpdwburst"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_pdwburst"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_wavemotion"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_wavemotiongun"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_heavywburst"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_wavepulse"
+  },
+  {
+    "modID": "CFT",
+    "type": "Weapon",
+    "id": "CFT_wrecker"
+  },
+  {
     "modID": "ness_saw",
     "type": "Ship",
     "id": "nes_carnelian"
