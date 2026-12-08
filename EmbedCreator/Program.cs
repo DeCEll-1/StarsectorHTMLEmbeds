@@ -183,28 +183,28 @@ internal class Program
             Console.WriteLine($"-> [{i + 1}/{elements.Count}] - {el.Id}…");
 
             var viewElement = await page.EvaluateAsync<JsonElement?>(@"() => {
-                    const v = window.lastView;
-                    if (!v) return null;
-                
-                    function clean(val, seen = new WeakSet()) {
-                        if (val === null || val === undefined) return null;
-                        if (typeof val === 'number') return Number.isFinite(val) ? val : null;
-                        if (typeof val === 'string' || typeof val === 'boolean') return val;
-                        if (typeof val !== 'object') return null;
-                        if (seen.has(val)) return null;
-                        seen.add(val);
-                
-                        if (Array.isArray(val)) return val.map(x => clean(x, seen));
-                
-                        const out = {};
-                        for (const [k, propVal] of Object.entries(val)) {
-                            out[k] = clean(propVal, seen);
-                        }
-                        return out;
+                const v = window.lastView;
+                if (!v) return null;
+            
+                function clean(val, seen = new WeakSet()) {
+                    if (val === null || val === undefined) return null;
+                    if (typeof val === 'number') return Number.isFinite(val) ? val : null;
+                    if (typeof val === 'string' || typeof val === 'boolean') return val;
+                    if (typeof val !== 'object') return null;
+                    if (seen.has(val)) return null;
+                    seen.add(val);
+            
+                    if (Array.isArray(val)) return val.map(x => clean(x, seen));
+            
+                    const out = {};
+                    for (const [k, propVal] of Object.entries(val)) {
+                        out[k] = clean(propVal, seen);
                     }
-                
-                    return clean(v);
-                }");
+                    return out;
+                }
+            
+                return clean(v);
+            }");
             if (viewElement is null || viewElement.Value.ValueKind == JsonValueKind.Undefined || viewElement.Value.ValueKind == JsonValueKind.Null)
             {
                 throw new InvalidOperationException(
@@ -234,33 +234,33 @@ internal class Program
             if (!imgExists)
             {
                 await page.EvaluateAsync(@"() => {
-            const imgs = Array.from(document.querySelectorAll('.must-load'));
-            if (imgs.length === 0) return Promise.resolve();
-            return Promise.all(
-                imgs.map((img) => img.complete
-                    ? Promise.resolve()
-                    : new Promise((resolve) => {
-                        img.addEventListener('load', resolve, { once: true });
-                        img.addEventListener('error', resolve, { once: true });
-                    }))
-            );
-        }");
+                    const imgs = Array.from(document.querySelectorAll('.must-load'));
+                    if (imgs.length === 0) return Promise.resolve();
+                    return Promise.all(
+                        imgs.map((img) => img.complete
+                            ? Promise.resolve()
+                            : new Promise((resolve) => {
+                                img.addEventListener('load', resolve, { once: true });
+                                img.addEventListener('error', resolve, { once: true });
+                            }))
+                    );
+                }");
             }
 
             var overflow = await page.EvaluateAsync<OverflowResult>(@"([selector]) => {
-        const div = document.querySelector(selector);
-        if (!div) return { found: false, extraWidth: 0, extraHeight: 0 };
+                const div = document.querySelector(selector);
+                if (!div) return { found: false, extraWidth: 0, extraHeight: 0 };
 
-        const rect = div.getBoundingClientRect();
-        const extraWidth = rect.right - window.innerWidth;
-        const extraHeight = rect.bottom - window.innerHeight;
+                const rect = div.getBoundingClientRect();
+                const extraWidth = rect.right - window.innerWidth;
+                const extraHeight = rect.bottom - window.innerHeight;
 
-        return {
-            found: true,
-            extraWidth: extraWidth > 1 ? Math.ceil(extraWidth) : 0,
-            extraHeight: extraHeight > 1 ? Math.ceil(extraHeight) : 0,
-        };
-    }", new[] { OverflowSelector });
+                return {
+                    found: true,
+                    extraWidth: extraWidth > 1 ? Math.ceil(extraWidth) : 0,
+                    extraHeight: extraHeight > 1 ? Math.ceil(extraHeight) : 0,
+                };
+            }", new[] { OverflowSelector });
 
             int finalWidth = Math.Min(
                 MaxViewportWidth,

@@ -1,5 +1,280 @@
 ﻿[
   {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_aleste_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_aleste_frig_classic"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_altagrave"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_altagrave_c"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_altagrave_ex"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_ashura_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_valkazard_geant"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_garegga_ml_carrier"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_garegga_xiv_carrier"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_garegga_tt_carrier"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_bassline"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_bellator"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_broadsword"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_panther_frig_xiv"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_caymon"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_ceylon"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_ps_damascus"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_ps_edessa"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_einhander"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_einhander_plus"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_exilium"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_whitebase"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_garegga"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_garegga_xiv"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_guardual"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_legioMech"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_invictus"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_kouto_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_leynos_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_morgana"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_morganab_dummy"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_musha_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_musha_frig_sniper"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_panther_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_raiden_carrier"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_sarissa"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_record_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_trident"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_ps_tripoli"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_valkazard"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_valkazard_kai"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_valkyrie"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_valkyrie_aleste"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_viator"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_valkenx_frig"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_monitor"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_xyphos"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_zanac"
+  },
+  {
+    "modID": "armaa",
+    "type": "Ship",
+    "id": "armaa_guardual_bs"
+  },
+  {
+    "modID": "armaa",
+    "type": "Weapon",
+    "id": "armaa_armorPod"
+  },
+  {
+    "modID": "armaa",
+    "type": "Weapon",
+    "id": "armaa_basilisk"
+  },
+  {
+    "modID": "armaa",
+    "type": "Weapon",
+    "id": "armaa_ionBuster"
+  },
+  {
+    "modID": "armaa",
+    "type": "Weapon",
+    "id": "armaa_fluxcannon"
+  },
+  {
+    "modID": "armaa",
+    "type": "Weapon",
+    "id": "armaa_curvyLaser"
+  },
+  {
+    "modID": "armaa",
+    "type": "Weapon",
+    "id": "armaa_morgana_beam"
+  },
+  {
     "modID": "arthrships",
     "type": "Ship",
     "id": "ass_apogee_P"
@@ -47,12 +322,12 @@
   {
     "modID": "arthrships",
     "type": "Ship",
-    "id": "ass_centurion_pather"
+    "id": "ass_centurion_orth"
   },
   {
     "modID": "arthrships",
     "type": "Ship",
-    "id": "ass_centurion_orth"
+    "id": "ass_centurion_pather"
   },
   {
     "modID": "arthrships",
@@ -352,16 +627,6 @@
   {
     "modID": "arthrships",
     "type": "Weapon",
-    "id": "ass_repairmoduleS"
-  },
-  {
-    "modID": "arthrships",
-    "type": "Weapon",
-    "id": "ass_repairmoduleM"
-  },
-  {
-    "modID": "arthrships",
-    "type": "Weapon",
     "id": "ass_armormortarS"
   },
   {
@@ -428,16 +693,6 @@
     "modID": "arthrships",
     "type": "Weapon",
     "id": "ass_devastatormissileLauncher"
-  },
-  {
-    "modID": "arthrships",
-    "type": "Weapon",
-    "id": "ass_external_cargoL"
-  },
-  {
-    "modID": "arthrships",
-    "type": "Weapon",
-    "id": "ass_external_cargoM"
   },
   {
     "modID": "arthrships",
@@ -635,19 +890,294 @@
     "id": "ass_heavypulselaser"
   },
   {
-    "modID": "arthrships",
-    "type": "Weapon",
-    "id": "ass_supermodular_superM"
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Accipiter"
   },
   {
-    "modID": "arthrships",
-    "type": "Weapon",
-    "id": "ass_supermodular_superL"
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Adventurer"
   },
   {
-    "modID": "arthrships",
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Aghast"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Ardea"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Australis"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Baldric"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Baldric_MK2"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Bitzer"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Bitzer_P"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Boggart"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Bogle"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Brigand"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Brigantine"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Buzzard"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Carnal"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Carnal_XIV"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Carnyx"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Cassina"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Chrysaor"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Commandant"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Constable"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Constable_P"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Covetor"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Cumulus"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Gallivanter"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Hartfell"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Haven"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Haven_P"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Hedgehog"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Killskipper"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Kingpin"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Lockout"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Lockout_LP"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Maraka"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Maraka_XIV"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Maraka_LP"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Marauder"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Nadir"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Nebula_MK2"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Preybird"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Preybird_LP"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Roamer"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Roamer_LP"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Roamer_P"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Ruswall"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Ruswall_P"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Shalloch"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Starliner_MK2"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Strix"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Terringzean"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Threave"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Timberwolf"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Tramp"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Tramp_MK2"
+  },
+  {
+    "modID": "BSC",
+    "type": "Ship",
+    "id": "BSC_Tungustan"
+  },
+  {
+    "modID": "BSC",
     "type": "Weapon",
-    "id": "ass_supermodular_superS"
+    "id": "BSC_Double_Mining_Laser"
+  },
+  {
+    "modID": "BSC",
+    "type": "Weapon",
+    "id": "BSC_Heavy_Bomb"
+  },
+  {
+    "modID": "BSC",
+    "type": "Weapon",
+    "id": "BSC_Sabot_MLMS"
   },
   {
     "modID": "CFT",
@@ -1090,6 +1620,726 @@
     "id": "CFT_wrecker"
   },
   {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_advocator"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_advocatorxivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_altergeist"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_bonnetheadlg"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_MidlineMech"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_MidlineMechpurple"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_LG_Mech"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_corvid"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_deputy"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_dijeh"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_diazxiv"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_fisheagleLG"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_garudalg"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_heliadae"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_heliadaexivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_hesperides"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_hesperidesp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_hesperidesxivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_kindlingLG"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_makoLG"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_manticorelg"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_manticorexivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_melinoe"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_menoetius"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_motorhead"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_motorheadxivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_nytro"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_owlLG"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_Phasegon"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_moralistlg"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_rickdiaz"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_rickdiazpink"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_ruination"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_ruinationxivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_viperlg"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_shadow"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_shocktrooper"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_shocktrooperxiv"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_shocktrooperxivp"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_skystrikerLG"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_slicer"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_solarizedflare"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_battlephantom"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_stheno"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_thanatos"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_whitefinlg"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_wyrm"
+  },
+  {
+    "modID": "Csp",
+    "type": "Ship",
+    "id": "csp_zagreus"
+  },
+  {
+    "modID": "Csp",
+    "type": "Weapon",
+    "id": "csp_gorgon"
+  },
+  {
+    "modID": "Csp",
+    "type": "Weapon",
+    "id": "csp_HeadBeam"
+  },
+  {
+    "modID": "Csp",
+    "type": "Weapon",
+    "id": "csp_HeadBeampurple"
+  },
+  {
+    "modID": "Csp",
+    "type": "Weapon",
+    "id": "csp_LGHeadBeam"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_abysswalker"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_scholarmvs"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_ascalon"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_kurierin"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_cainhurst"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_chrysostom"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_cipher"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_searchlight"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_verteidiger"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_kiel"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_dominion"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_dragonhunter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_sunder_mvs"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_scharfrichter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_falcon_mvs_ew"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_provisioner"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_intervention"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_kriegsmesser"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_kris"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_lauretana"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_anker"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_malakh"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_815"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_hetzer"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_sammlerin"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_principality"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_puukko"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_scytale"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_shashka"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_florian"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_helena"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_helena_mil"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_raphael"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_stiletto"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_kiteskipper"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_testament"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_testudo"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_tzaphkiel"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Ship",
+    "id": "expsp_virtue"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_slap2"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_slap"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_slap_med"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_arcfusil"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_armorhunter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_poke_fighter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_poke"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_blam"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_coilciws"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_coilciwsmini"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_cuff_fighter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_electrolance"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_evelyn"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_melta"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_coilciws_med"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_gluonlance"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_poke_med"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_railcannon"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_iapetus"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_coilciwsbuiltin"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_multilaser"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_pokemini"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_pokemini_fighter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_flickmini"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_microlance"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_scalpel"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_autogun"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_hammerrackmns"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_chainhunter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_hunterflak"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_supportlaser"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_morganbeam"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_particle_caliver"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_particle_caliver_fighter"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_particle_scatterblaster"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_asciitpc"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_dpcannon"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_pulsarburstl"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_pulsarburstr"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_razorwind"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_reiterpallasch_builtin"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_coilciws_lrg"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_lockdown"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_tap"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_trip"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_particle_caliver_med"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_lrm_med"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_plasmamrm"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_type56"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_type56_med"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_plinker"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_plinker_sml"
+  },
+  {
+    "modID": "exshippack",
+    "type": "Weapon",
+    "id": "expsp_jab"
+  },
+  {
     "modID": "ness_saw",
     "type": "Ship",
     "id": "nes_carnelian"
@@ -1152,6 +2402,11 @@
   {
     "modID": "ness_saw",
     "type": "Weapon",
+    "id": "nes_mining_drill"
+  },
+  {
+    "modID": "ness_saw",
+    "type": "Weapon",
     "id": "nes_assault_mjolnir"
   },
   {
@@ -1163,11 +2418,6 @@
     "modID": "randomweapons",
     "type": "Ship",
     "id": "test_conqueror"
-  },
-  {
-    "modID": "randomweapons",
-    "type": "Ship",
-    "id": "rwc_eagle_ii"
   },
   {
     "modID": "randomweapons",
@@ -1267,6 +2517,11 @@
   {
     "modID": "randomweapons",
     "type": "Weapon",
+    "id": "rwc_harpoon_reload"
+  },
+  {
+    "modID": "randomweapons",
+    "type": "Weapon",
     "id": "rwc_positron"
   },
   {
@@ -1303,6 +2558,11 @@
     "modID": "randomweapons",
     "type": "Weapon",
     "id": "test_tachyon_accelerator"
+  },
+  {
+    "modID": "randomweapons",
+    "type": "Weapon",
+    "id": "tpb"
   },
   {
     "modID": "secretsofthefrontier",
@@ -1542,12 +2802,12 @@
   {
     "modID": "swp",
     "type": "Ship",
-    "id": "swp_buffalo_luddic_path"
+    "id": "swp_buffalo_diktat"
   },
   {
     "modID": "swp",
     "type": "Ship",
-    "id": "swp_buffalo_diktat"
+    "id": "swp_buffalo_luddic_path"
   },
   {
     "modID": "swp",
@@ -1927,6 +3187,16 @@
   {
     "modID": "swp",
     "type": "Weapon",
+    "id": "swp_boss_camoturret"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
+    "id": "swp_boss_canistercannon"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
     "id": "swp_contender"
   },
   {
@@ -1942,6 +3212,11 @@
   {
     "modID": "swp",
     "type": "Weapon",
+    "id": "swp_gungnir"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
     "id": "swp_ionblaster"
   },
   {
@@ -1952,12 +3227,27 @@
   {
     "modID": "swp",
     "type": "Weapon",
+    "id": "swp_boss_roycocannon"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
+    "id": "swp_excelsiorcannon"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
     "id": "swp_inferno"
   },
   {
     "modID": "swp",
     "type": "Weapon",
     "id": "swp_iontorpedo"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
+    "id": "swp_klutotekhnes"
   },
   {
     "modID": "swp",
@@ -1983,6 +3273,11 @@
     "modID": "swp",
     "type": "Weapon",
     "id": "swp_plasmaflame"
+  },
+  {
+    "modID": "swp",
+    "type": "Weapon",
+    "id": "swp_redeemer"
   },
   {
     "modID": "swp",
@@ -2132,12 +3427,12 @@
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "cerberus_luddic_path"
+    "id": "cerberus_d_pirates"
   },
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "cerberus_d_pirates"
+    "id": "cerberus_luddic_path"
   },
   {
     "modID": "starsector-core",
@@ -2292,12 +3587,12 @@
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "gremlin_luddic_path"
+    "id": "gremlin_d_pirates"
   },
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "gremlin_d_pirates"
+    "id": "gremlin_luddic_path"
   },
   {
     "modID": "starsector-core",
@@ -2352,6 +3647,11 @@
   {
     "modID": "starsector-core",
     "type": "Ship",
+    "id": "hound_d_pirates"
+  },
+  {
+    "modID": "starsector-core",
+    "type": "Ship",
     "id": "hound_hegemony"
   },
   {
@@ -2363,11 +3663,6 @@
     "modID": "starsector-core",
     "type": "Ship",
     "id": "hound_luddic_path"
-  },
-  {
-    "modID": "starsector-core",
-    "type": "Ship",
-    "id": "hound_d_pirates"
   },
   {
     "modID": "starsector-core",
@@ -2397,12 +3692,12 @@
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "kite_pirates"
+    "id": "kite_original"
   },
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "kite_original"
+    "id": "kite_pirates"
   },
   {
     "modID": "starsector-core",
@@ -2722,12 +4017,12 @@
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "venture_pather"
+    "id": "venture_p"
   },
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "venture_p"
+    "id": "venture_pather"
   },
   {
     "modID": "starsector-core",
@@ -2752,12 +4047,12 @@
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "wolf_hegemony"
+    "id": "wolf_d_pirates"
   },
   {
     "modID": "starsector-core",
     "type": "Ship",
-    "id": "wolf_d_pirates"
+    "id": "wolf_hegemony"
   },
   {
     "modID": "starsector-core",
@@ -2792,12 +4087,12 @@
   {
     "modID": "starsector-core",
     "type": "Station",
-    "id": "station1"
+    "id": "station1_midline"
   },
   {
     "modID": "starsector-core",
     "type": "Station",
-    "id": "station1_midline"
+    "id": "station1"
   },
   {
     "modID": "starsector-core",
@@ -2807,12 +4102,12 @@
   {
     "modID": "starsector-core",
     "type": "Station",
-    "id": "station3_midline"
+    "id": "station3_hightech"
   },
   {
     "modID": "starsector-core",
     "type": "Station",
-    "id": "station3_hightech"
+    "id": "station3_midline"
   },
   {
     "modID": "starsector-core",
@@ -3003,6 +4298,11 @@
     "modID": "starsector-core",
     "type": "Weapon",
     "id": "harpoonpod"
+  },
+  {
+    "modID": "starsector-core",
+    "type": "Weapon",
+    "id": "heavy_adjudicator"
   },
   {
     "modID": "starsector-core",
@@ -3368,6 +4668,11 @@
     "modID": "starsector-core",
     "type": "Weapon",
     "id": "taclaser"
+  },
+  {
+    "modID": "starsector-core",
+    "type": "Weapon",
+    "id": "tpc"
   },
   {
     "modID": "starsector-core",
@@ -4002,6 +5307,21 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_bearclaw"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_bomb_bay"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_tpc"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_burst_ciws"
   },
   {
@@ -4082,6 +5402,11 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_hammer_carrier_p_launcher"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_hammer_pod"
   },
   {
@@ -4117,12 +5442,22 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_prospector_drill"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_spike_battery"
   },
   {
     "modID": "vayramerged",
     "type": "Weapon",
     "id": "vayra_spike_pod"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_jaguar_fighter"
   },
   {
     "modID": "vayramerged",
@@ -4147,12 +5482,27 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_superheavy_driver"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_vlrms_med"
   },
   {
     "modID": "vayramerged",
     "type": "Weapon",
     "id": "vayra_vlrms_large"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_heavy_torpedo_fighter"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_rocketpod_fighter"
   },
   {
     "modID": "vayramerged",
@@ -4202,7 +5552,17 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_jordan_lcpkv"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_aam_med"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_vsrm_fighter"
   },
   {
     "modID": "vayramerged",
@@ -4217,7 +5577,27 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_light_fission_fighter"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_light_cutter"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_lighttac"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_dervish_gun"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_lr_mining_laser"
   },
   {
     "modID": "vayramerged",
@@ -4227,7 +5607,17 @@
   {
     "modID": "vayramerged",
     "type": "Weapon",
+    "id": "vayra_martyr_cannon"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
     "id": "vayra_combat_laser"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_mining_lance"
   },
   {
     "modID": "vayramerged",
@@ -4288,6 +5678,11 @@
     "modID": "vayramerged",
     "type": "Weapon",
     "id": "antediluvian_solon_blaster"
+  },
+  {
+    "modID": "vayramerged",
+    "type": "Weapon",
+    "id": "vayra_thermal_lance_builtin"
   },
   {
     "modID": "vayramerged",
